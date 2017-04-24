@@ -27,7 +27,7 @@ HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC
 
 ## 支持情况
  |         | HLS           | FLV |  RMTP |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ------------- |:-------------:| -----:|-----:|
+| col 3 is      | right-aligned | $1600 | |
+| col 2 is      | centered      |   $12 | |
+| zebra stripes | are neat      |    $1 | |
