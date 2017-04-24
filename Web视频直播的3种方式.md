@@ -22,12 +22,19 @@ HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC
 
 
 ### FLV(flv.js)
+使用flv.js来播放flv流。
+兼容：
+* 手机端浏览器不支持
+* PC端浏览器支持
 
 ### RMTP(Flash插件)
+通过Flash插件走实时视频数据。
+兼容：
+* 手机端浏览器不支持，因为Adobe的Flash不支持手机端了。
+* PC端浏览器支持
 
 ## 支持情况
- |         | HLS           | FLV |  RMTP |
-| ------------- |:-------------:| -----:|-----:|
-| col 3 is      | right-aligned | $1600 | |
-| col 2 is      | centered      |   $12 | |
-| zebra stripes | are neat      |    $1 | |
+ |               | HLS           | FLV        |  RMTP |
+| -------------- |:-------------:| ----------:|-----: |
+| PC             | 不支持         | 支持       | 支持  |
+| iOS/Androd     | 支持（延迟大）  | 不支持     | 不支持|
