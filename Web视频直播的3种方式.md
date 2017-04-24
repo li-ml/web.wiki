@@ -1,5 +1,6 @@
 ## 总体思路：
-### 1.由于H5中的video标签最多只能支持3种视频格式的播放：Ogg、MPEG4、WebM的格式
+### 技术方案1.**采用HTML5。** 期望手机(iOS,Androd)和PC端都能共用。
+由于H5中的video标签最多只能支持3种视频格式的播放：Ogg、MPEG4、WebM的格式
 MPEG4 - 点播的方式，要全部加载完成.mp4文件后，才开始播放；文件使用 H264 视频编解码器和AAC音频编解码器
 WebM - WebM 文件使用 VP8 视频编解码器和 Vorbis 音频编解码器
 Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
@@ -13,7 +14,7 @@ Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
 </video>
 `
 
-### 2.浏览器插件(flash)或者JS(flv.js)来扩展
+### 技术方案2.**浏览器插件方式。** 浏览器插件(flash)或者JS(flv.js)来扩展
 -Flash插件。如Flowplayer,ckplayer，StrobeMediaPlayback.swf
 -Flv.js。
 
