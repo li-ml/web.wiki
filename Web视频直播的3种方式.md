@@ -4,23 +4,24 @@ MPEG4 - 点播的方式，要全部加载完成.mp4文件后，才开始播放�
 WebM - WebM 文件使用 VP8 视频编解码器和 Vorbis 音频编解码器
 Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
 
-````````HTML
+`HTML
 <video width="320" height="240" controls>
     <source src="movie.mp4" type="video/mp4">
     <source src="movie.ogg" type="video/ogg">
     您的浏览器不支持 video 标签。
 </video>
-````````
+`
 
-## 2.利用浏览器插件(flash)或者JS(flv.js)来扩展
+## 2.浏览器插件(flash)或者JS(flv.js)来扩展
+-Flash插件，如Flowplayer,ckplayer
 
+## 视频直播的3种方式:
+###  HLS（ts）
+HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC和Apple终端的音视频服务。包括一个m3u(8)的索引文件，TS媒体分片文件和key加密串文件。
 
-# 视频直播的3种方式:
-###  HLS
-由于H5只能播放 HLS采用切片的
-# FLV(flv.js)
+### FLV(flv.js)
 
-# RMTP
+### RMTP
 
-# 支持情况
+## 支持情况
  
