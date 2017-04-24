@@ -18,8 +18,9 @@ Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
 
 ## 视频直播的3种方式:
 ###  HLS（ts）
-HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC和Apple终端的音视频服务。包括一个m3u(8)的索引文件，TS媒体分片文件和key加密串文件。
-
+HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC和Apple终端的音视频服务。包括一个m3u(8)的索引文件，TS媒体分片文件和key加密串文件。由于是将mp4的小片段连续播放，所以**延时很大（6秒以上）**。
+* 手机端浏览器支持
+* PC端浏览器支持
 
 ### FLV(flv.js)
 使用flv.js来播放flv流。
