@@ -1,5 +1,5 @@
-# 总体思路：
-## 1.由于H5中的video标签最多只能支持3种视频格式的播放：Ogg、MPEG4、WebM的格式
+## 总体思路：
+### 1.由于H5中的video标签最多只能支持3种视频格式的播放：Ogg、MPEG4、WebM的格式
 MPEG4 - 点播的方式，要全部加载完成.mp4文件后，才开始播放；文件使用 H264 视频编解码器和AAC音频编解码器
 WebM - WebM 文件使用 VP8 视频编解码器和 Vorbis 音频编解码器
 Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
@@ -12,16 +12,22 @@ Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
 </video>
 `
 
-## 2.浏览器插件(flash)或者JS(flv.js)来扩展
--Flash插件，如Flowplayer,ckplayer
+### 2.浏览器插件(flash)或者JS(flv.js)来扩展
+-Flash插件。如Flowplayer,ckplayer，StrobeMediaPlayback.swf
+-Flv.js。
 
 ## 视频直播的3种方式:
 ###  HLS（ts）
 HLS (HTTP Live Streaming)，Apple的动态码率自适应技术。主要用于PC和Apple终端的音视频服务。包括一个m3u(8)的索引文件，TS媒体分片文件和key加密串文件。
 
+
 ### FLV(flv.js)
 
-### RMTP
+### RMTP(Flash插件)
 
 ## 支持情况
- 
+ |         | HLS           | FLV |  RMTP |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
