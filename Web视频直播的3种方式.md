@@ -4,7 +4,8 @@ MPEG4 - 点播的方式，要全部加载完成.mp4文件后，才开始播放�
 WebM - WebM 文件使用 VP8 视频编解码器和 Vorbis 音频编解码器
 Ogg - Ogg 文件使用 Theora 视频编解码器和 Vorbis音频编解码器
 
-`HTML
+
+`html
 <video width="320" height="240" controls>
     <source src="movie.mp4" type="video/mp4">
     <source src="movie.ogg" type="video/ogg">
