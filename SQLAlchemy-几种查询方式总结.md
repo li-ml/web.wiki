@@ -43,18 +43,18 @@ person = session.query(Person.name, Person.created_at,
              Person.created_at).first()
 记录总数查询：
 
-from sqlalchemy import func
+		from sqlalchemy import func
 
-# count User records, without
-# using a subquery.
-session.query(func.count(User.id))
+		# count User records, without
+		# using a subquery.
+		session.query(func.count(User.id))
 
-# return count of user "id" grouped
-# by "name"
-session.query(func.count(User.id)).\
-        group_by(User.name)
+		# return count of user "id" grouped
+		# by "name"
+		session.query(func.count(User.id)).\
+		        group_by(User.name)
 
-from sqlalchemy import distinct
+		from sqlalchemy import distinct
 
-# count distinct "name" values
-session.query(func.count(distinct(User.name)))
+		# count distinct "name" values
+		session.query(func.count(distinct(User.name)))
